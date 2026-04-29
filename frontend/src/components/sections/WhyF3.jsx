@@ -64,14 +64,14 @@ export default function WhyF3() {
               </span>
             </div>
             <h2
-              className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]"
+              className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]"
               data-testid="why-f3-title"
             >
               The internet
               <br />
               optimized for
               <br />
-              <span className="italic font-light text-zinc-400">virality</span> is
+              <span className="italic font-normal text-zinc-400">virality</span> is
               broken.
             </h2>
           </div>

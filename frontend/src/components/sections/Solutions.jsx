@@ -25,10 +25,10 @@ export default function Solutions() {
             <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 03 · How it works
             </div>
-            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
+            <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]">
               The compounding
               <br />
-              <span className="italic font-light text-zinc-400">flywheel.</span>
+              <span className="italic font-normal text-zinc-400">flywheel.</span>
             </h2>
           </div>
           <div className="lg:col-span-5 flex items-end">

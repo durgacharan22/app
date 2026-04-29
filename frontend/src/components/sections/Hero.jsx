@@ -48,7 +48,7 @@ export default function Hero() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left: Copy */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-6">
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -65,15 +65,15 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-heading font-medium text-white text-[44px] sm:text-6xl lg:text-[80px] leading-[0.95] tracking-tighter"
+              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[44px] leading-[1.15] tracking-tight"
             >
               The premium{" "}
               <span className="text-zinc-400">AI-powered</span>
               <br />
               media ecosystem for{" "}
-              <span className="italic font-light text-zinc-300">news,</span>
+              <span className="italic font-normal text-zinc-300">news,</span>
               <br />
-              <span className="italic font-light text-zinc-300">knowledge</span> &
+              <span className="italic font-normal text-zinc-300">knowledge</span> &
               current affairs.
             </motion.h1>
 
@@ -98,7 +98,7 @@ export default function Hero() {
               <a
                 href="#platform"
                 data-testid="hero-cta-explore"
-                className="group inline-flex items-center gap-2 bg-white text-black px-6 py-3.5 text-sm font-medium hover:bg-zinc-200 transition-colors"
+                className="group inline-flex items-center gap-2 bg-violet-700 text-white px-6 py-3.5 text-sm font-medium hover:bg-violet-600 transition-colors"
               >
                 Explore Platform
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={2} />
@@ -148,38 +148,11 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.0, delay: 0.4 }}
-            className="lg:col-span-5"
+            className="lg:col-span-6"
           >
             <EcosystemFlywheel />
           </motion.div>
         </div>
-
-        {/* Ticker */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.0 }}
-          className="mt-20 md:mt-28 border-y border-white/10 py-4 overflow-hidden relative"
-        >
-          <div className="flex animate-marquee whitespace-nowrap gap-12 text-[11px] font-mono uppercase tracking-[0.25em] text-zinc-500">
-            {Array(2).fill(null).map((_, i) => (
-              <div key={i} className="flex items-center gap-12 shrink-0">
-                <span>Signal Over Noise</span>
-                <span className="text-violet-300">●</span>
-                <span>Directed Intent Engine</span>
-                <span className="text-violet-300">●</span>
-                <span>AI-Native Curation</span>
-                <span className="text-violet-300">●</span>
-                <span>High-Integrity Content</span>
-                <span className="text-violet-300">●</span>
-                <span>Premium Media PaaS</span>
-                <span className="text-violet-300">●</span>
-                <span>Founded · MMXXV</span>
-                <span className="text-violet-300">●</span>
-              </div>
-            ))}
-          </div>
-        </motion.div>
       </div>
     </section>
   );

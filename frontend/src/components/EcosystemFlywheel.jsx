@@ -14,9 +14,10 @@ export default function EcosystemFlywheel() {
   const cy = 250;
 
   return (
-    <div className="relative w-full aspect-square max-w-[520px] mx-auto">
+    <div className="relative w-full aspect-square max-w-[640px] mx-auto">
       {/* outer glow */}
-      <div className="absolute inset-8 rounded-full bg-violet-600/10 blur-3xl" />
+      <div className="absolute inset-4 rounded-full bg-violet-700/20 blur-3xl" />
+      <div className="absolute inset-12 rounded-full bg-purple-500/15 blur-2xl" />
 
       <svg
         viewBox="0 0 500 500"
@@ -102,14 +103,17 @@ export default function EcosystemFlywheel() {
         })}
 
         {/* Center AI core */}
-        <circle cx={cx} cy={cy} r="80" fill="url(#coreGrad)" className="animate-pulse-glow" />
-        <circle cx={cx} cy={cy} r="42" fill="#000000" stroke="rgba(255,255,255,0.4)" strokeWidth="1" />
-        <circle cx={cx} cy={cy} r="42" fill="none" stroke="#7c3aed" strokeWidth="1" strokeDasharray="80 200" className="orbit-dash" />
-        <text x={cx} y={cy - 4} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="JetBrains Mono" letterSpacing="2">
-          F3 · AI
+        <circle cx={cx} cy={cy} r="92" fill="url(#coreGrad)" className="animate-pulse-glow" />
+        <circle cx={cx} cy={cy} r="58" fill="#000000" stroke="rgba(255,255,255,0.45)" strokeWidth="1" />
+        <circle cx={cx} cy={cy} r="58" fill="none" stroke="#7c3aed" strokeWidth="1.2" strokeDasharray="100 250" className="orbit-dash" />
+        <text x={cx} y={cy - 6} textAnchor="middle" fill="#a78bfa" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">
+          F3
         </text>
-        <text x={cx} y={cy + 14} textAnchor="middle" fill="#7c3aed" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">
-          CORE
+        <text x={cx} y={cy + 10} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="PT Serif" fontStyle="italic">
+          Media
+        </text>
+        <text x={cx} y={cy + 26} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="PT Serif" fontStyle="italic">
+          Platform
         </text>
 
         {/* Orbital nodes */}
@@ -119,14 +123,14 @@ export default function EcosystemFlywheel() {
           const y = cy + Math.sin(rad) * R;
           return (
             <g key={n.label}>
-              <circle cx={x} cy={y} r="22" fill="#0a0a0a" stroke="rgba(255,255,255,0.25)" strokeWidth="1" />
-              <circle cx={x} cy={y} r="4" fill={n.color} />
+              <circle cx={x} cy={y} r="28" fill="#0a0a0a" stroke="rgba(255,255,255,0.3)" strokeWidth="1" />
+              <circle cx={x} cy={y} r="5" fill={n.color} />
               <text
                 x={x}
-                y={y + 42}
+                y={y + 50}
                 textAnchor="middle"
-                fill="#a1a1aa"
-                fontSize="9"
+                fill="#c4b5fd"
+                fontSize="10"
                 fontFamily="JetBrains Mono"
                 letterSpacing="2"
               >

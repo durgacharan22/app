@@ -50,11 +50,11 @@ export default function About() {
             <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 05 · About
             </div>
-            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0] mb-8">
+            <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0] mb-8">
               Building infrastructure
               <br />
               for the{" "}
-              <span className="italic font-light text-zinc-400">future of media.</span>
+              <span className="italic font-normal text-zinc-400">future of media.</span>
             </h2>
 
             <div className="space-y-5 text-zinc-300 text-base md:text-[17px] leading-relaxed max-w-2xl">

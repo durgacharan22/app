@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Compass, Radio, Coins, Cpu, Layers } from "lucide-react";
+import { Compass, Radio, Coins, Layers } from "lucide-react";
 
 const LAYERS = [
   {
@@ -45,10 +45,10 @@ export default function Platform() {
             <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 02 · Platform
             </div>
-            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
+            <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]">
               A new media
               <br />
-              <span className="italic font-light text-zinc-400">operating system.</span>
+              <span className="italic font-normal text-zinc-400">operating system.</span>
             </h2>
           </div>
           <div className="lg:col-span-5 flex items-end">
@@ -96,7 +96,7 @@ export default function Platform() {
                     </div>
                   </div>
 
-                  <h3 className="font-heading text-3xl text-white tracking-tight mb-3">
+                  <h3 className="font-serif-display text-2xl md:text-3xl text-white tracking-tight mb-3">
                     {l.name}
                   </h3>
                   <p className="text-sm text-zinc-400 leading-relaxed mb-8">{l.desc}</p>
@@ -112,24 +112,6 @@ export default function Platform() {
                 </motion.div>
               );
             })}
-          </div>
-
-          {/* Bottom AI core bar */}
-          <div className="border-t border-white/10 px-6 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <Cpu className="w-4 h-4 text-violet-300" strokeWidth={1.5} />
-              <div>
-                <div className="text-sm text-white font-medium">F3 Core · AI Substrate</div>
-                <div className="text-[11px] font-mono text-zinc-500">
-                  Powers Discover, Engage, Monetize · Modality-aware · Continuously learning
-                </div>
-              </div>
-            </div>
-            <div className="flex items-center gap-2 text-[11px] font-mono text-zinc-500">
-              <span className="px-2 py-1 border border-white/10">vector-graph</span>
-              <span className="px-2 py-1 border border-white/10">retrieval</span>
-              <span className="px-2 py-1 border border-white/10">scoring</span>
-            </div>
           </div>
         </div>
       </div>
