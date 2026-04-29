@@ -1,0 +1,116 @@
+{
+  "theme": "dark",
+  "archetype": "Swiss & High-Contrast (Archetype 4) infused with Apple Pro and Bloomberg Intelligence aesthetics.",
+  "colors": {
+    "background": {
+      "primary": "#000000",
+      "secondary": "#09090b",
+      "tertiary": "#18181b"
+    },
+    "text": {
+      "primary": "#f8fafc",
+      "secondary": "#a1a1aa",
+      "muted": "#52525b"
+    },
+    "accent": {
+      "primary": "#ea580c",
+      "hover": "#f97316",
+      "light": "rgba(234, 88, 12, 0.15)"
+    },
+    "surface": {
+      "glass": "bg-black/60 backdrop-blur-xl border border-white/10",
+      "card": "bg-zinc-950 border border-zinc-900 hover:border-white/20 transition-colors",
+      "gradient_glow": "bg-gradient-to-r from-orange-600/20 to-transparent blur-xl"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Cabinet Grotesk', sans-serif",
+      "body": "'Manrope', sans-serif",
+      "mono": "'JetBrains Mono', monospace",
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap');",
+        "@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,500,700,400,300&display=swap');"
+      ]
+    },
+    "sizing": {
+      "h1": "text-5xl md:text-6xl+ tracking-tighter font-medium",
+      "h2": "text-3xl md:text-4xl tracking-tight font-medium",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold text-orange-500"
+    }
+  },
+  "layout": {
+    "spacing_scale": "Generous (p-8, p-12, p-24, gap-8, gap-12)",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section": "py-24 md:py-32 relative",
+    "grid_patterns": {
+      "bento": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
+      "cards": "grid grid-cols-1 md:grid-cols-3 gap-6"
+    }
+  },
+  "components": {
+    "navigation": "Sticky top-0 z-50 w-full bg-black/70 backdrop-blur-xl border-b border-white/5. Flex container with Logo on left, Nav links center, CTA right.",
+    "buttons": {
+      "primary": "bg-white text-black px-6 py-3 rounded-none font-medium hover:bg-zinc-200 transition-colors flex items-center gap-2",
+      "secondary": "bg-transparent border border-white/20 text-white px-6 py-3 rounded-none hover:border-white hover:bg-white/5 transition-all flex items-center gap-2",
+      "accent": "bg-orange-600 text-white px-6 py-3 rounded-none font-medium hover:bg-orange-500 transition-colors"
+    },
+    "cards": {
+      "feature": "bg-zinc-950/50 border border-white/5 p-8 flex flex-col gap-4 hover:-translate-y-1 hover:border-white/20 transition-all duration-300",
+      "insight": "group relative overflow-hidden bg-zinc-900 border border-white/5 aspect-[4/5] flex flex-col justify-end p-6"
+    }
+  },
+  "animations": {
+    "scroll": "Use framer-motion for simple 'fade-in-up' staggered reveals on scroll.",
+    "hover": "Subtle border color shifts (white/5 to white/20) and slight lift (-translate-y-1). Images inside cards should scale up slightly (scale-105) on group-hover."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5, text-zinc-400. On hover, turn text-white or text-orange-500."
+  },
+  "image_urls": [
+    {
+      "category": "hero_background",
+      "url": "https://images.pexels.com/photos/17194838/pexels-photo-17194838.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Ethereal fiber optic strands cascading with glowing blue lights. Use as a subtle, heavily darkened background layer (opacity 20-30%) with a radial gradient mask to ground the hero text."
+    },
+    {
+      "category": "market_background",
+      "url": "https://images.unsplash.com/photo-1777187785273-5818e7d84997?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHxkYXRhJTIwdmlzdWFsaXphdGlvbiUyMGFic3RyYWN0JTIwZGFya3xlbnwwfHx8fDE3Nzc0Mjg3NDV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract golden wave. Use behind the 'Market Opportunity' stats with a multiply or heavy dark overlay."
+    },
+    {
+      "category": "about_image",
+      "url": "https://images.pexels.com/photos/29644165/pexels-photo-29644165.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Dark glass facade reflecting swirling clouds. Use in the About section with a monochrome/grayscale filter."
+    },
+    {
+      "category": "insights_card_1",
+      "url": "https://images.unsplash.com/photo-1690430979952-b2fe90150f44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxjb3Jwb3JhdGUlMjBleGVjdXRpdmUlMjBidXNpbmVzcyUyMHJlYWRpbmclMjBkYXJrfGVufDB8fHx8MTc3NzQyODczNHww&ixlib=rb-4.1.0&q=85",
+      "description": "Man reading book in B&W. Future of Intent Economy article."
+    },
+    {
+      "category": "insights_card_2",
+      "url": "https://images.pexels.com/photos/8124212/pexels-photo-8124212.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Businessman with blue folder. AI and Media Infrastructure article. Apply grayscale filter."
+    },
+    {
+      "category": "insights_card_3",
+      "url": "https://images.pexels.com/photos/5778221/pexels-photo-5778221.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Professional reading in jet. Reinventing Creator Economics article. Apply grayscale filter."
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Install framer-motion, lucide-react. Ensure Tailwind config has 'cabinet-grotesk' and 'manrope' fonts.",
+    "Do NOT use standard Shadcn cards; build custom div structures to match the 'Swiss & High-Contrast' aesthetic using pure sharp edges (rounded-none or max rounded-sm).",
+    "Hero Section: Use a towering, massive H1 text. Background should have the hero image heavily overlayed with black (`bg-black/80`).",
+    "Implement anchor link smooth scrolling for the sticky navigation.",
+    "Add 'data-testid' to all buttons, navigation links, and cards.",
+    "Use grid-cols-1 md:grid-cols-12 logic for the 'Platform' and 'Why F3' sections to create asymmetric bento box layouts.",
+    "Make the 'Accent Color' (orange-600) incredibly rare. Use it only for the Overlines and maybe 1 primary CTA to ensure high-end Apple/Stripe feel.",
+    "For the Logo, use a text span: <span className='font-heading font-bold text-2xl tracking-tighter'>F<span className='text-orange-500'>3</span></span>"
+  ]
+}
