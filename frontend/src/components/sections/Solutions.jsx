@@ -42,10 +42,9 @@ export default function Solutions() {
         {/* Flywheel SVG */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
           <div className="lg:col-span-6">
-            <div className="relative aspect-square max-w-[600px] mx-auto">
-              {/* ambient purple halos behind diagram */}
-              <div className="absolute inset-6 rounded-full bg-violet-700/25 blur-3xl pointer-events-none" />
-              <div className="absolute inset-16 rounded-full bg-purple-500/20 blur-2xl pointer-events-none" />
+            <div className="relative aspect-square max-w-[570px] mx-auto">
+              {/* ambient purple halo — softer */}
+              <div className="absolute inset-12 rounded-full bg-violet-700/12 blur-3xl pointer-events-none" />
 
               <svg viewBox="0 0 400 400" className="relative w-full h-full" data-testid="solutions-flywheel">
                 <defs>
@@ -67,23 +66,23 @@ export default function Solutions() {
                 {/* outer ring base */}
                 <circle cx="200" cy="200" r="170" fill="none" stroke="rgba(168,85,247,0.18)" strokeWidth="1.5" />
 
-                {/* glowing rotating arc — clockwise */}
-                <g
-                  className="spin-slow"
-                  style={{ transformOrigin: "200px 200px", filter: "url(#purple-glow)" }}
-                >
-                  <circle
-                    cx="200"
-                    cy="200"
-                    r="170"
-                    fill="none"
-                    stroke="url(#arc)"
-                    strokeWidth="3"
-                    strokeLinecap="round"
-                    strokeDasharray="180 800"
-                  />
-                  {/* leading bright dot */}
-                  <circle cx="370" cy="200" r="5" fill="#c4b5fd" />
+                {/* glowing rotating arc — clockwise (arc only inside glow filter) */}
+                <g className="spin-slow" style={{ transformOrigin: "200px 200px" }}>
+                  <g style={{ filter: "url(#purple-glow)" }}>
+                    <circle
+                      cx="200"
+                      cy="200"
+                      r="170"
+                      fill="none"
+                      stroke="url(#arc)"
+                      strokeWidth="3"
+                      strokeLinecap="round"
+                      strokeDasharray="180 800"
+                    />
+                  </g>
+                  {/* lead dot — sharp, at the BEGINNING of the arc (angle 0 = 3 o'clock) */}
+                  <circle cx="370" cy="200" r="5.5" fill="#ffffff" />
+                  <circle cx="370" cy="200" r="2.5" fill="#7c3aed" />
                 </g>
 
                 {/* inner ring */}
@@ -93,15 +92,14 @@ export default function Solutions() {
                 <text x="200" y="194" textAnchor="middle" fill="#c4b5fd" fontSize="10" fontFamily="JetBrains Mono" letterSpacing="3">F3 / FLYWHEEL</text>
                 <text x="200" y="222" textAnchor="middle" fill="#ffffff" fontFamily="PT Serif" fontStyle="italic" fontSize="26">Compounding</text>
 
-                {/* 4 quadrant nodes */}
+                {/* 4 quadrant nodes — sharp outline, no halo */}
                 {FLY_NODES.map((n, i) => {
                   const angle = (i * 90 - 90) * (Math.PI / 180);
                   const x = 200 + Math.cos(angle) * 170;
                   const y = 200 + Math.sin(angle) * 170;
                   return (
                     <g key={n}>
-                      <circle cx={x} cy={y} r="38" fill="#000" stroke="rgba(168,85,247,0.45)" strokeWidth="1.5" />
-                      <circle cx={x} cy={y} r="38" fill="none" stroke="rgba(168,85,247,0.15)" strokeWidth="6" />
+                      <circle cx={x} cy={y} r="38" fill="#000000" stroke="#a855f7" strokeWidth="1.25" />
                       <text x={x} y={y + 5} textAnchor="middle" fill="#fff" fontSize="13" fontFamily="PT Serif">{n}</text>
                     </g>
                   );
