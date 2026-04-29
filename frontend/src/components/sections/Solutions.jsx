@@ -46,7 +46,7 @@ export default function Solutions() {
               {/* ambient purple halo — softer */}
               <div className="absolute inset-12 rounded-full bg-violet-700/12 blur-3xl pointer-events-none" />
 
-              <svg viewBox="0 0 400 400" className="relative w-full h-full" data-testid="solutions-flywheel">
+              <svg viewBox="-30 -30 460 460" className="relative w-full h-full" data-testid="solutions-flywheel">
                 <defs>
                   <linearGradient id="arc" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stopColor="#a855f7" stopOpacity="1" />
@@ -80,9 +80,9 @@ export default function Solutions() {
                       strokeDasharray="180 800"
                     />
                   </g>
-                  {/* lead dot — sharp, at the BEGINNING of the arc (angle 0 = 3 o'clock) */}
-                  <circle cx="370" cy="200" r="5.5" fill="#ffffff" />
-                  <circle cx="370" cy="200" r="2.5" fill="#7c3aed" />
+                  {/* lead dot — sharp, at the head of the moving arc (end of the visible dasharray, leading the motion) */}
+                  <circle cx="283" cy="348" r="6" fill="#ffffff" />
+                  <circle cx="283" cy="348" r="2.8" fill="#7c3aed" />
                 </g>
 
                 {/* inner ring */}
@@ -99,7 +99,7 @@ export default function Solutions() {
                   const y = 200 + Math.sin(angle) * 170;
                   return (
                     <g key={n}>
-                      <circle cx={x} cy={y} r="38" fill="#000000" stroke="#a855f7" strokeWidth="1.25" />
+                      <circle cx={x} cy={y} r="38" fill="#000000" stroke="rgba(168, 85, 247, 0.5)" strokeWidth="1.25" />
                       <text x={x} y={y + 5} textAnchor="middle" fill="#fff" fontSize="13" fontFamily="PT Serif">{n}</text>
                     </g>
                   );
