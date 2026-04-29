@@ -97,14 +97,14 @@ export default function Contact() {
             <div className="text-[10px] font-mono uppercase tracking-[0.3em] text-zinc-500 mb-2">
               Direct line
             </div>
-            <div className="font-heading text-2xl md:text-3xl text-white">
+            <div className="font-serif-display text-2xl md:text-3xl text-white">
               {EMAIL}
             </div>
           </div>
           <a
             href={`mailto:${EMAIL}`}
             data-testid="contact-direct-email"
-            className="inline-flex items-center gap-2 bg-white text-black px-6 py-3.5 text-sm font-medium hover:bg-zinc-200 transition-colors"
+            className="inline-flex items-center gap-2 bg-violet-700 text-white px-6 py-3.5 text-sm font-medium hover:bg-violet-600 transition-colors"
           >
             <Mail className="w-4 h-4" strokeWidth={2} />
             Write to F3

@@ -43,9 +43,9 @@ export default function Footer() {
           <div className="text-[11px] font-mono uppercase tracking-[0.3em] text-violet-300 mb-4">
             Manifesto
           </div>
-          <div className="font-heading text-3xl md:text-5xl lg:text-6xl tracking-tighter text-white leading-[1.0]">
+          <div className="font-serif-display text-3xl md:text-5xl lg:text-6xl tracking-tight text-white leading-[1.1]">
             F3 Media —{" "}
-            <span className="italic font-light text-zinc-400">
+            <span className="italic font-normal text-zinc-400">
               Signal over noise.
             </span>
           </div>

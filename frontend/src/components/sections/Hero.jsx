@@ -65,7 +65,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[44px] leading-[1.15] tracking-tight"
+              className="font-serif-display text-white text-[36px] sm:text-5xl lg:text-[58px] leading-[1.12] tracking-tight"
             >
               The premium{" "}
               <span className="text-zinc-400">AI-powered</span>

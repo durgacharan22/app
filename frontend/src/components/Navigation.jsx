@@ -15,12 +15,12 @@ export const Logo = ({ className = "" }) => (
   <a
     href="#home"
     data-testid="brand-logo"
-    className={`flex items-center gap-2 select-none ${className}`}
+    className={`flex items-center gap-3 select-none ${className}`}
   >
-    <span className="font-heading font-bold text-2xl tracking-tighter text-white">
+    <span className="font-heading font-bold text-3xl md:text-[34px] tracking-tighter text-white leading-none">
       F<span className="text-violet-300">3</span>
     </span>
-    <span className="hidden sm:inline-block text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-500 border-l border-white/10 pl-2 ml-1">
+    <span className="hidden sm:inline-block text-[11px] md:text-xs font-mono uppercase tracking-[0.28em] text-zinc-300 border-l border-white/15 pl-3">
       Media Inc.
     </span>
   </a>
@@ -92,7 +92,7 @@ export default function Navigation() {
           <a
             href="#contact"
             data-testid="nav-cta-partner"
-            className="hidden md:inline-flex items-center gap-1.5 text-[13px] font-medium text-black bg-white px-4 py-2 hover:bg-zinc-200 transition-colors"
+            className="hidden md:inline-flex items-center gap-1.5 text-[13px] font-medium text-white bg-violet-700 px-4 py-2 hover:bg-violet-600 transition-colors"
           >
             Partner With Us
             <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={2} />
@@ -133,7 +133,7 @@ export default function Navigation() {
                 href="#contact"
                 onClick={() => setOpen(false)}
                 data-testid="mobile-nav-cta"
-                className="mt-4 text-center bg-white text-black py-3 font-medium"
+                className="mt-4 text-center bg-violet-700 text-white py-3 font-medium hover:bg-violet-600 transition-colors"
               >
                 Partner With Us
               </a>
