@@ -42,7 +42,7 @@ export default function Platform() {
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 md:mb-20">
           <div className="lg:col-span-7">
-            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 02 · Platform
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -92,7 +92,7 @@ export default function Platform() {
                       {l.tag}
                     </div>
                     <div className="w-10 h-10 border border-white/15 flex items-center justify-center group-hover:border-violet-500/60 transition-colors">
-                      <Icon className="w-4 h-4 text-zinc-300 group-hover:text-violet-500" strokeWidth={1.5} />
+                      <Icon className="w-4 h-4 text-zinc-300 group-hover:text-violet-300" strokeWidth={1.5} />
                     </div>
                   </div>
 
@@ -104,7 +104,7 @@ export default function Platform() {
                   <div className="space-y-2 pt-6 border-t border-white/10">
                     {l.bullets.map((b) => (
                       <div key={b} className="flex items-center gap-3 text-[12px] font-mono text-zinc-500">
-                        <span className="text-violet-500">+</span>
+                        <span className="text-violet-300">+</span>
                         <span>{b}</span>
                       </div>
                     ))}
@@ -117,7 +117,7 @@ export default function Platform() {
           {/* Bottom AI core bar */}
           <div className="border-t border-white/10 px-6 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div className="flex items-center gap-3">
-              <Cpu className="w-4 h-4 text-violet-500" strokeWidth={1.5} />
+              <Cpu className="w-4 h-4 text-violet-300" strokeWidth={1.5} />
               <div>
                 <div className="text-sm text-white font-medium">F3 Core · AI Substrate</div>
                 <div className="text-[11px] font-mono text-zinc-500">

@@ -43,7 +43,7 @@ export default function Contact() {
 
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
+          <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
             Chapter 07 · Contact
           </div>
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -74,7 +74,7 @@ export default function Contact() {
               >
                 <div className="flex items-center justify-between mb-8">
                   <div className="w-11 h-11 border border-white/15 flex items-center justify-center group-hover:border-violet-500/60 transition-colors">
-                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-violet-500" strokeWidth={1.5} />
+                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-violet-300" strokeWidth={1.5} />
                   </div>
                   <span className="font-mono text-[10px] tracking-[0.25em] text-zinc-600">
                     0{i + 1} / 03

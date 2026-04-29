@@ -22,7 +22,7 @@ export default function Solutions() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 md:mb-20">
           <div className="lg:col-span-7">
-            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 03 · How it works
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -119,7 +119,7 @@ export default function Solutions() {
                   className="group bg-black hover:bg-zinc-950 transition-colors p-6 md:p-7 relative"
                 >
                   <div className="flex items-center justify-between mb-5">
-                    <span className="font-mono text-[11px] tracking-[0.25em] text-violet-500">
+                    <span className="font-mono text-[11px] tracking-[0.25em] text-violet-300">
                       {s.id}
                     </span>
                     <Icon className="w-4 h-4 text-zinc-500 group-hover:text-white transition-colors" strokeWidth={1.5} />
@@ -127,7 +127,7 @@ export default function Solutions() {
                   <div className="font-heading text-lg text-white leading-snug mb-2">{s.title}</div>
                   <p className="text-xs text-zinc-500 leading-relaxed">{s.desc}</p>
                   {i < STEPS.length - 1 && (
-                    <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 z-10 text-violet-500 text-xs font-mono">
+                    <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 z-10 text-violet-300 text-xs font-mono">
                       →
                     </div>
                   )}

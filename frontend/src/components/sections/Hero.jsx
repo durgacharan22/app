@@ -55,7 +55,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.1 }}
               className="flex items-center gap-3 mb-6"
             >
-              <span className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase">
+              <span className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase">
                 Introducing F3 Media
               </span>
               <span className="hr-line w-16" />
@@ -165,17 +165,17 @@ export default function Hero() {
             {Array(2).fill(null).map((_, i) => (
               <div key={i} className="flex items-center gap-12 shrink-0">
                 <span>Signal Over Noise</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
                 <span>Directed Intent Engine</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
                 <span>AI-Native Curation</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
                 <span>High-Integrity Content</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
                 <span>Premium Media PaaS</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
                 <span>Founded · MMXXV</span>
-                <span className="text-violet-500">●</span>
+                <span className="text-violet-300">●</span>
               </div>
             ))}
           </div>

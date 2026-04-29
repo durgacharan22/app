@@ -40,7 +40,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         {/* Manifesto strip */}
         <div className="mb-16">
-          <div className="text-[11px] font-mono uppercase tracking-[0.3em] text-violet-500 mb-4">
+          <div className="text-[11px] font-mono uppercase tracking-[0.3em] text-violet-300 mb-4">
             Manifesto
           </div>
           <div className="font-heading text-3xl md:text-5xl lg:text-6xl tracking-tighter text-white leading-[1.0]">

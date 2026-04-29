@@ -35,7 +35,7 @@ export default function About() {
               <div className="font-mono text-[10px] tracking-[0.3em] text-zinc-300 uppercase">
                 F3 · MMXXV
               </div>
-              <div className="font-mono text-[10px] tracking-[0.3em] text-violet-500 uppercase">
+              <div className="font-mono text-[10px] tracking-[0.3em] text-violet-300 uppercase">
                 Signal Over Noise
               </div>
             </div>
@@ -47,7 +47,7 @@ export default function About() {
 
           {/* Content */}
           <div className="lg:col-span-7">
-            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase mb-6">
               Chapter 05 · About
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0] mb-8">
@@ -79,7 +79,7 @@ export default function About() {
                 const Icon = f.icon;
                 return (
                   <div key={f.label} className="bg-black p-5">
-                    <Icon className="w-4 h-4 text-violet-500 mb-3" strokeWidth={1.5} />
+                    <Icon className="w-4 h-4 text-violet-300 mb-3" strokeWidth={1.5} />
                     <div className="text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-500 mb-1">
                       {f.label}
                     </div>

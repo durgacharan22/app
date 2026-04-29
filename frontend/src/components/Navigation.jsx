@@ -18,7 +18,7 @@ export const Logo = ({ className = "" }) => (
     className={`flex items-center gap-2 select-none ${className}`}
   >
     <span className="font-heading font-bold text-2xl tracking-tighter text-white">
-      F<span className="text-violet-500">3</span>
+      F<span className="text-violet-300">3</span>
     </span>
     <span className="hidden sm:inline-block text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-500 border-l border-white/10 pl-2 ml-1">
       Media Inc.
