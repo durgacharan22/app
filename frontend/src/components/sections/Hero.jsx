@@ -67,14 +67,10 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.15 }}
               className="font-serif-display text-white text-[36px] sm:text-5xl lg:text-[58px] leading-[1.12] tracking-tight"
             >
-              The premium{" "}
-              <span className="text-zinc-400">AI-powered</span>
-              <br />
-              media ecosystem for{" "}
-              <span className="italic font-normal text-zinc-300">news,</span>
-              <br />
-              <span className="italic font-normal text-zinc-300">knowledge</span> &
-              current affairs.
+              The premium <span className="text-zinc-400">AI-powered</span> media ecosystem for{" "}
+              <span className="italic font-normal text-zinc-300">news,</span>{" "}
+              <span className="italic font-normal text-zinc-300">knowledge</span>{" "}
+              & current affairs.
             </motion.h1>
 
             <motion.p
