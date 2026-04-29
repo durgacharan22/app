@@ -37,12 +37,12 @@ export default function Platform() {
       className="relative py-24 md:py-32 border-t border-white/5 overflow-hidden"
     >
       <div className="absolute inset-0 grid-bg-fine opacity-30 pointer-events-none" />
-      <div className="absolute top-0 left-1/3 w-[500px] h-[500px] rounded-full bg-orange-600/5 blur-[140px] pointer-events-none" />
+      <div className="absolute top-0 left-1/3 w-[500px] h-[500px] rounded-full bg-violet-600/5 blur-[140px] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 md:mb-20">
           <div className="lg:col-span-7">
-            <div className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
               Chapter 02 · Platform
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -68,7 +68,7 @@ export default function Platform() {
               F3 / Architecture
             </div>
             <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+              <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
               Live · v1.0
             </div>
           </div>
@@ -91,8 +91,8 @@ export default function Platform() {
                     <div className="text-[10px] font-mono uppercase tracking-[0.3em] text-zinc-500">
                       {l.tag}
                     </div>
-                    <div className="w-10 h-10 border border-white/15 flex items-center justify-center group-hover:border-orange-500/60 transition-colors">
-                      <Icon className="w-4 h-4 text-zinc-300 group-hover:text-orange-500" strokeWidth={1.5} />
+                    <div className="w-10 h-10 border border-white/15 flex items-center justify-center group-hover:border-violet-500/60 transition-colors">
+                      <Icon className="w-4 h-4 text-zinc-300 group-hover:text-violet-500" strokeWidth={1.5} />
                     </div>
                   </div>
 
@@ -104,7 +104,7 @@ export default function Platform() {
                   <div className="space-y-2 pt-6 border-t border-white/10">
                     {l.bullets.map((b) => (
                       <div key={b} className="flex items-center gap-3 text-[12px] font-mono text-zinc-500">
-                        <span className="text-orange-500">+</span>
+                        <span className="text-violet-500">+</span>
                         <span>{b}</span>
                       </div>
                     ))}
@@ -117,7 +117,7 @@ export default function Platform() {
           {/* Bottom AI core bar */}
           <div className="border-t border-white/10 px-6 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div className="flex items-center gap-3">
-              <Cpu className="w-4 h-4 text-orange-500" strokeWidth={1.5} />
+              <Cpu className="w-4 h-4 text-violet-500" strokeWidth={1.5} />
               <div>
                 <div className="text-sm text-white font-medium">F3 Core · AI Substrate</div>
                 <div className="text-[11px] font-mono text-zinc-500">

@@ -38,12 +38,12 @@ export default function Contact() {
       data-testid="section-contact"
       className="relative py-24 md:py-32 border-t border-white/5 overflow-hidden"
     >
-      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-orange-600/10 blur-[160px] pointer-events-none" />
+      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-violet-600/10 blur-[160px] pointer-events-none" />
       <div className="absolute inset-0 grid-bg-fine grid-mask opacity-25 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-          <div className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase mb-6">
+          <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
             Chapter 07 · Contact
           </div>
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -73,8 +73,8 @@ export default function Contact() {
                 className="group bg-black hover:bg-zinc-950 transition-colors p-8 md:p-10 flex flex-col"
               >
                 <div className="flex items-center justify-between mb-8">
-                  <div className="w-11 h-11 border border-white/15 flex items-center justify-center group-hover:border-orange-500/60 transition-colors">
-                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-orange-500" strokeWidth={1.5} />
+                  <div className="w-11 h-11 border border-white/15 flex items-center justify-center group-hover:border-violet-500/60 transition-colors">
+                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-violet-500" strokeWidth={1.5} />
                   </div>
                   <span className="font-mono text-[10px] tracking-[0.25em] text-zinc-600">
                     0{i + 1} / 03

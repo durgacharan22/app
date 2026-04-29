@@ -12,8 +12,8 @@
     --text-primary: #f8fafc;
     --text-secondary: #a1a1aa;
     --text-muted: #52525b;
-    --accent: #ea580c;
-    --accent-hover: #f97316;
+    --accent: #7c3aed;
+    --accent-hover: #a855f7;
 }
 
 * {
@@ -35,7 +35,7 @@ body {
 }
 
 ::selection {
-    background: rgba(234, 88, 12, 0.4);
+    background: rgba(124, 58, 237, 0.45);
     color: #ffffff;
 }
 
@@ -140,7 +140,7 @@ body {
 
 /* Sharp focus rings */
 :focus-visible {
-    outline: 1px solid #ea580c;
+    outline: 1px solid #7c3aed;
     outline-offset: 2px;
 }
 

@@ -59,7 +59,7 @@ export default function WhyF3() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 md:mb-20">
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3 mb-6">
-              <span className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase">
+              <span className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase">
                 Chapter 01 · Why F3
               </span>
             </div>
@@ -102,8 +102,8 @@ export default function WhyF3() {
                 className="group bg-black hover:bg-zinc-950 transition-colors p-8 md:p-10 flex flex-col"
               >
                 <div className="flex items-center justify-between mb-8">
-                  <div className="w-11 h-11 border border-white/15 flex items-center justify-center group-hover:border-orange-500/60 transition-colors">
-                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-orange-500" strokeWidth={1.5} />
+                  <div className="w-11 h-11 border border-white/15 flex items-center justify-center group-hover:border-violet-500/60 transition-colors">
+                    <Icon className="w-5 h-5 text-zinc-300 group-hover:text-violet-500" strokeWidth={1.5} />
                   </div>
                   <span className="font-mono text-[11px] tracking-[0.25em] text-zinc-600">
                     {g.index} / 03
@@ -127,7 +127,7 @@ export default function WhyF3() {
                 </ul>
 
                 <div className="mt-8 pt-6 border-t border-white/10">
-                  <div className="text-[10px] font-mono uppercase tracking-[0.25em] text-orange-500 mb-2 flex items-center gap-2">
+                  <div className="text-[10px] font-mono uppercase tracking-[0.25em] text-violet-500 mb-2 flex items-center gap-2">
                     F3 Solution <ArrowRight className="w-3 h-3" strokeWidth={2} />
                   </div>
                   <p className="text-sm text-white leading-relaxed">{g.solution}</p>

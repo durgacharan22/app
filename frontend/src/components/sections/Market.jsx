@@ -83,7 +83,7 @@ export default function Market() {
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 md:mb-20">
           <div className="lg:col-span-7">
-            <div className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
               Chapter 04 · Market
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -143,7 +143,7 @@ export default function Market() {
                   data-testid={`market-pillar-${i}`}
                   className="group border border-white/10 bg-black p-6 hover:border-white/30 hover:-translate-y-0.5 transition-all"
                 >
-                  <Icon className="w-5 h-5 text-zinc-400 group-hover:text-orange-500 transition-colors mb-5" strokeWidth={1.5} />
+                  <Icon className="w-5 h-5 text-zinc-400 group-hover:text-violet-500 transition-colors mb-5" strokeWidth={1.5} />
                   <div className="font-heading text-xl text-white mb-2">{p.title}</div>
                   <p className="text-sm text-zinc-400 leading-relaxed">{p.desc}</p>
                 </motion.div>

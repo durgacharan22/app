@@ -16,7 +16,7 @@ export default function EcosystemFlywheel() {
   return (
     <div className="relative w-full aspect-square max-w-[520px] mx-auto">
       {/* outer glow */}
-      <div className="absolute inset-8 rounded-full bg-orange-600/10 blur-3xl" />
+      <div className="absolute inset-8 rounded-full bg-violet-600/10 blur-3xl" />
 
       <svg
         viewBox="0 0 500 500"
@@ -25,14 +25,14 @@ export default function EcosystemFlywheel() {
       >
         <defs>
           <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#f97316" stopOpacity="0.9" />
-            <stop offset="50%" stopColor="#ea580c" stopOpacity="0.4" />
+            <stop offset="0%" stopColor="#a855f7" stopOpacity="0.9" />
+            <stop offset="50%" stopColor="#7c3aed" stopOpacity="0.4" />
             <stop offset="100%" stopColor="#000000" stopOpacity="0" />
           </radialGradient>
           <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#ea580c" stopOpacity="0" />
-            <stop offset="50%" stopColor="#ea580c" stopOpacity="0.8" />
-            <stop offset="100%" stopColor="#ea580c" stopOpacity="0" />
+            <stop offset="0%" stopColor="#7c3aed" stopOpacity="0" />
+            <stop offset="50%" stopColor="#7c3aed" stopOpacity="0.8" />
+            <stop offset="100%" stopColor="#7c3aed" stopOpacity="0" />
           </linearGradient>
         </defs>
 
@@ -65,7 +65,7 @@ export default function EcosystemFlywheel() {
             strokeWidth="1.5"
             strokeDasharray="4 8"
           />
-          <circle cx={cx + R} cy={cy} r="3" fill="#f97316" />
+          <circle cx={cx + R} cy={cy} r="3" fill="#a855f7" />
         </g>
 
         {/* Reverse orbit */}
@@ -104,11 +104,11 @@ export default function EcosystemFlywheel() {
         {/* Center AI core */}
         <circle cx={cx} cy={cy} r="80" fill="url(#coreGrad)" className="animate-pulse-glow" />
         <circle cx={cx} cy={cy} r="42" fill="#000000" stroke="rgba(255,255,255,0.4)" strokeWidth="1" />
-        <circle cx={cx} cy={cy} r="42" fill="none" stroke="#ea580c" strokeWidth="1" strokeDasharray="80 200" className="orbit-dash" />
+        <circle cx={cx} cy={cy} r="42" fill="none" stroke="#7c3aed" strokeWidth="1" strokeDasharray="80 200" className="orbit-dash" />
         <text x={cx} y={cy - 4} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="JetBrains Mono" letterSpacing="2">
           F3 · AI
         </text>
-        <text x={cx} y={cy + 14} textAnchor="middle" fill="#ea580c" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">
+        <text x={cx} y={cy + 14} textAnchor="middle" fill="#7c3aed" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">
           CORE
         </text>
 
@@ -144,7 +144,7 @@ export default function EcosystemFlywheel() {
         transition={{ delay: 0.6 }}
         className="absolute -top-2 left-2 hidden md:flex items-center gap-2 text-[10px] font-mono uppercase tracking-widest text-zinc-500"
       >
-        <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+        <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
         Live ecosystem
       </motion.div>
       <motion.div

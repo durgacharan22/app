@@ -25,7 +25,7 @@ export default function Hero() {
             "radial-gradient(ellipse 70% 60% at 50% 50%, black 20%, transparent 70%)",
         }}
       />
-      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-orange-600/10 blur-[160px] pointer-events-none" />
+      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-violet-600/10 blur-[160px] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-6 md:px-10">
         {/* Top meta strip */}
@@ -36,7 +36,7 @@ export default function Hero() {
           className="flex items-center justify-between mb-12 md:mb-16"
         >
           <div className="flex items-center gap-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-violet-500 animate-pulse" />
             <span className="text-[10px] font-mono uppercase tracking-[0.3em] text-zinc-500">
               F3 / Index · Q4 2025
             </span>
@@ -55,7 +55,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.1 }}
               className="flex items-center gap-3 mb-6"
             >
-              <span className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase">
+              <span className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase">
                 Introducing F3 Media
               </span>
               <span className="hr-line w-16" />
@@ -165,17 +165,17 @@ export default function Hero() {
             {Array(2).fill(null).map((_, i) => (
               <div key={i} className="flex items-center gap-12 shrink-0">
                 <span>Signal Over Noise</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
                 <span>Directed Intent Engine</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
                 <span>AI-Native Curation</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
                 <span>High-Integrity Content</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
                 <span>Premium Media PaaS</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
                 <span>Founded · MMXXV</span>
-                <span className="text-orange-500">●</span>
+                <span className="text-violet-500">●</span>
               </div>
             ))}
           </div>

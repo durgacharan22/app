@@ -48,7 +48,7 @@ export default function Insights() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14 md:mb-20">
           <div>
-            <div className="text-[11px] font-mono tracking-[0.3em] text-orange-500 uppercase mb-6">
+            <div className="text-[11px] font-mono tracking-[0.3em] text-violet-500 uppercase mb-6">
               Chapter 06 · Insights
             </div>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white tracking-tighter leading-[1.0]">
@@ -85,14 +85,14 @@ export default function Insights() {
                   <span className="font-mono text-[10px] tracking-[0.3em] text-zinc-200 uppercase bg-black/60 backdrop-blur px-2 py-1">
                     {a.no}
                   </span>
-                  <span className="font-mono text-[10px] tracking-[0.3em] text-orange-400 uppercase">
+                  <span className="font-mono text-[10px] tracking-[0.3em] text-violet-400 uppercase">
                     {a.category}
                   </span>
                 </div>
               </div>
 
               <div className="p-6 md:p-7">
-                <h3 className="font-heading text-2xl text-white tracking-tight leading-tight mb-3 group-hover:text-orange-500 transition-colors">
+                <h3 className="font-heading text-2xl text-white tracking-tight leading-tight mb-3 group-hover:text-violet-500 transition-colors">
                   {a.title}
                 </h3>
                 <p className="text-sm text-zinc-400 leading-relaxed mb-6">{a.excerpt}</p>

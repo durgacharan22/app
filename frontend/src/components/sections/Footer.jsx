@@ -40,7 +40,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         {/* Manifesto strip */}
         <div className="mb-16">
-          <div className="text-[11px] font-mono uppercase tracking-[0.3em] text-orange-500 mb-4">
+          <div className="text-[11px] font-mono uppercase tracking-[0.3em] text-violet-500 mb-4">
             Manifesto
           </div>
           <div className="font-heading text-3xl md:text-5xl lg:text-6xl tracking-tighter text-white leading-[1.0]">
@@ -59,7 +59,7 @@ export default function Footer() {
               current affairs. Headquartered in the USA. Remote-first.
             </p>
             <div className="mt-6 flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.25em] text-zinc-500">
-              <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+              <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
               Building · MMXXV
             </div>
           </div>

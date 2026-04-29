@@ -3,13 +3,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const NAV_LINKS = [
-  { label: "Home", href: "#home" },
   { label: "Why F3", href: "#why-f3" },
   { label: "Platform", href: "#platform" },
   { label: "Solutions", href: "#solutions" },
   { label: "Market", href: "#market" },
   { label: "About", href: "#about" },
-  { label: "Insights", href: "#insights" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -20,7 +18,7 @@ export const Logo = ({ className = "" }) => (
     className={`flex items-center gap-2 select-none ${className}`}
   >
     <span className="font-heading font-bold text-2xl tracking-tighter text-white">
-      F<span className="text-orange-500">3</span>
+      F<span className="text-violet-500">3</span>
     </span>
     <span className="hidden sm:inline-block text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-500 border-l border-white/10 pl-2 ml-1">
       Media Inc.
@@ -81,7 +79,7 @@ export default function Navigation() {
                 {isActive && (
                   <motion.span
                     layoutId="nav-active"
-                    className="absolute left-3 right-3 -bottom-0.5 h-px bg-orange-500"
+                    className="absolute left-3 right-3 -bottom-0.5 h-px bg-violet-500"
                     transition={{ type: "spring", bounce: 0.2, duration: 0.5 }}
                   />
                 )}
