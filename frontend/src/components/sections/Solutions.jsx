@@ -41,26 +41,57 @@ export default function Solutions() {
 
         {/* Flywheel SVG */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
-          <div className="lg:col-span-5">
-            <div className="relative aspect-square max-w-[440px] mx-auto">
-              <svg viewBox="0 0 400 400" className="w-full h-full" data-testid="solutions-flywheel">
+          <div className="lg:col-span-6">
+            <div className="relative aspect-square max-w-[600px] mx-auto">
+              {/* ambient purple halos behind diagram */}
+              <div className="absolute inset-6 rounded-full bg-violet-700/25 blur-3xl pointer-events-none" />
+              <div className="absolute inset-16 rounded-full bg-purple-500/20 blur-2xl pointer-events-none" />
+
+              <svg viewBox="0 0 400 400" className="relative w-full h-full" data-testid="solutions-flywheel">
                 <defs>
                   <linearGradient id="arc" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#7c3aed" stopOpacity="0.8" />
-                    <stop offset="100%" stopColor="#7c3aed" stopOpacity="0.1" />
+                    <stop offset="0%" stopColor="#a855f7" stopOpacity="1" />
+                    <stop offset="50%" stopColor="#7c3aed" stopOpacity="0.9" />
+                    <stop offset="100%" stopColor="#a855f7" stopOpacity="0.2" />
                   </linearGradient>
+                  <filter id="purple-glow" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="4" result="blur" />
+                    <feMerge>
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="blur" />
+                      <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                  </filter>
                 </defs>
 
-                {/* outer ring */}
-                <circle cx="200" cy="200" r="170" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="1" />
-                <circle cx="200" cy="200" r="170" fill="none" stroke="url(#arc)" strokeWidth="1.5" strokeDasharray="120 800" className="spin-slow" style={{ transformOrigin: "200px 200px" }} />
+                {/* outer ring base */}
+                <circle cx="200" cy="200" r="170" fill="none" stroke="rgba(168,85,247,0.18)" strokeWidth="1.5" />
+
+                {/* glowing rotating arc — clockwise */}
+                <g
+                  className="spin-slow"
+                  style={{ transformOrigin: "200px 200px", filter: "url(#purple-glow)" }}
+                >
+                  <circle
+                    cx="200"
+                    cy="200"
+                    r="170"
+                    fill="none"
+                    stroke="url(#arc)"
+                    strokeWidth="3"
+                    strokeLinecap="round"
+                    strokeDasharray="180 800"
+                  />
+                  {/* leading bright dot */}
+                  <circle cx="370" cy="200" r="5" fill="#c4b5fd" />
+                </g>
 
                 {/* inner ring */}
-                <circle cx="200" cy="200" r="100" fill="none" stroke="rgba(255,255,255,0.06)" strokeWidth="1" strokeDasharray="2 6" />
+                <circle cx="200" cy="200" r="110" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="1" strokeDasharray="2 8" />
 
                 {/* center label */}
-                <text x="200" y="196" textAnchor="middle" fill="#a1a1aa" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">F3 / FLYWHEEL</text>
-                <text x="200" y="216" textAnchor="middle" fill="#ffffff" fontFamily="Cabinet Grotesk" fontSize="22">Compounding</text>
+                <text x="200" y="194" textAnchor="middle" fill="#c4b5fd" fontSize="10" fontFamily="JetBrains Mono" letterSpacing="3">F3 / FLYWHEEL</text>
+                <text x="200" y="222" textAnchor="middle" fill="#ffffff" fontFamily="PT Serif" fontStyle="italic" fontSize="26">Compounding</text>
 
                 {/* 4 quadrant nodes */}
                 {FLY_NODES.map((n, i) => {
@@ -69,10 +100,9 @@ export default function Solutions() {
                   const y = 200 + Math.sin(angle) * 170;
                   return (
                     <g key={n}>
-                      <circle cx={x} cy={y} r="32" fill="#000" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
-                      <text x={x} y={y + 4} textAnchor="middle" fill="#fff" fontSize="11" fontFamily="Cabinet Grotesk">{n}</text>
-                      {/* arrow indicator */}
-                      <text x={x + 38} y={y + 4} fill="#7c3aed" fontSize="14" fontFamily="JetBrains Mono">→</text>
+                      <circle cx={x} cy={y} r="38" fill="#000" stroke="rgba(168,85,247,0.45)" strokeWidth="1.5" />
+                      <circle cx={x} cy={y} r="38" fill="none" stroke="rgba(168,85,247,0.15)" strokeWidth="6" />
+                      <text x={x} y={y + 5} textAnchor="middle" fill="#fff" fontSize="13" fontFamily="PT Serif">{n}</text>
                     </g>
                   );
                 })}
@@ -80,7 +110,7 @@ export default function Solutions() {
             </div>
           </div>
 
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-6">
             <div className="grid grid-cols-2 gap-px bg-white/10 border border-white/10">
               {FLY_NODES.map((n, i) => (
                 <div key={n} className="bg-black p-6 md:p-8">
