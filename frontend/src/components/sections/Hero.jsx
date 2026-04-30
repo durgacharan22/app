@@ -65,7 +65,8 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] leading-[1.4] tracking-tight"
+              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] tracking-tight"
+              style={{ lineHeight: 1.9 }}
             >
               A premium, AI-powered destination for news, knowledge and current
               affairs.
