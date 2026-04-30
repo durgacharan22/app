@@ -65,12 +65,10 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-serif-display text-white text-[36px] sm:text-5xl lg:text-[58px] leading-[1.12] tracking-tight"
+              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] leading-[1.15] tracking-tight"
             >
-              A premium, <span className="text-zinc-400">AI-powered</span> destination for{" "}
-              <span className="italic font-normal text-zinc-300">news,</span>{" "}
-              <span className="italic font-normal text-zinc-300">knowledge</span>{" "}
-              and current affairs.
+              A premium, AI-powered destination for news, knowledge and current
+              affairs.
             </motion.h1>
 
             <motion.p
