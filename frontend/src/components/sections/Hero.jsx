@@ -65,7 +65,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] leading-[1.15] tracking-tight"
+              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] leading-[1.4] tracking-tight"
             >
               A premium, AI-powered destination for news, knowledge and current
               affairs.
@@ -113,27 +113,6 @@ export default function Hero() {
                 Partner With Us
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={2} />
               </a>
-            </motion.div>
-
-            {/* Stat strip */}
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
-              className="mt-14 grid grid-cols-3 gap-6 max-w-xl"
-            >
-              {[
-                { v: "01", l: "Operating system" },
-                { v: "03", l: "Platform layers" },
-                { v: "∞", l: "Compounding signal" },
-              ].map((s) => (
-                <div key={s.l} className="border-l border-white/10 pl-4">
-                  <div className="font-heading text-3xl text-white tabular">{s.v}</div>
-                  <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-zinc-500 mt-1">
-                    {s.l}
-                  </div>
-                </div>
-              ))}
             </motion.div>
           </div>
 
