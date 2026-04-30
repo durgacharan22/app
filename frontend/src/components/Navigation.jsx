@@ -17,7 +17,7 @@ export const Logo = ({ className = "" }) => (
     data-testid="brand-logo"
     className={`flex items-center gap-3 select-none ${className}`}
   >
-    <span className="font-heading font-bold text-3xl md:text-[34px] tracking-tighter text-white leading-none">
+    <span className="font-serif-display font-bold text-3xl md:text-[34px] tracking-tight text-white leading-none">
       F<span className="text-violet-300">3</span>
     </span>
     <span className="hidden sm:inline-block text-[11px] md:text-xs font-mono uppercase tracking-[0.28em] text-zinc-300 border-l border-white/15 pl-3">
