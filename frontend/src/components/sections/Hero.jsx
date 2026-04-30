@@ -61,16 +61,15 @@ export default function Hero() {
               <span className="hr-line w-16" />
             </motion.div>
 
-            <motion.h1
+            <motion.h2
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.15 }}
-              className="font-serif-display text-white text-[30px] sm:text-4xl lg:text-[46px] tracking-tight"
-              style={{ lineHeight: 1.9 }}
+              className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]"
             >
               A premium, AI-powered destination for news, knowledge and current
               affairs.
-            </motion.h1>
+            </motion.h2>
 
             <motion.p
               initial={{ opacity: 0, y: 14 }}
