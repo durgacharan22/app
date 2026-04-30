@@ -56,7 +56,7 @@ export default function Hero() {
               className="flex items-center gap-3 mb-6"
             >
               <span className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase">
-                The Ecosystem of Internet
+                The Ecosystem of Intent
               </span>
               <span className="hr-line w-16" />
             </motion.div>
