@@ -56,7 +56,7 @@ export default function Hero() {
               className="flex items-center gap-3 mb-6"
             >
               <span className="text-[11px] font-mono tracking-[0.3em] text-violet-300 uppercase">
-                Introducing F3 Media
+                The Ecosystem of Internet
               </span>
               <span className="hr-line w-16" />
             </motion.div>
@@ -67,10 +67,10 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.15 }}
               className="font-serif-display text-white text-[36px] sm:text-5xl lg:text-[58px] leading-[1.12] tracking-tight"
             >
-              The premium <span className="text-zinc-400">AI-powered</span> media ecosystem for{" "}
+              A premium, <span className="text-zinc-400">AI-powered</span> destination for{" "}
               <span className="italic font-normal text-zinc-300">news,</span>{" "}
               <span className="italic font-normal text-zinc-300">knowledge</span>{" "}
-              & current affairs.
+              and current affairs.
             </motion.h1>
 
             <motion.p

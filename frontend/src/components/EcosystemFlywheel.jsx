@@ -109,11 +109,8 @@ export default function EcosystemFlywheel() {
         <text x={cx} y={cy - 6} textAnchor="middle" fill="#a78bfa" fontSize="9" fontFamily="JetBrains Mono" letterSpacing="3">
           F3
         </text>
-        <text x={cx} y={cy + 10} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="PT Serif" fontStyle="italic">
+        <text x={cx} y={cy + 14} textAnchor="middle" fill="#ffffff" fontSize="15" fontFamily="PT Serif" fontStyle="italic">
           Media
-        </text>
-        <text x={cx} y={cy + 26} textAnchor="middle" fill="#ffffff" fontSize="13" fontFamily="PT Serif" fontStyle="italic">
-          Platform
         </text>
 
         {/* Orbital nodes */}

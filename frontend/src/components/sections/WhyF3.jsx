@@ -29,7 +29,7 @@ const GROUPS = [
       "No reward for serious, deep engagement",
       "Trust erosion in mass-market platforms",
     ],
-    solution: "Curated depth, knowledge rewards, signal you can act on.",
+    solution: "Curated depth, knowledge rewards, signals you can act on.",
   },
   {
     id: "advertisers",
@@ -67,19 +67,19 @@ export default function WhyF3() {
               className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]"
               data-testid="why-f3-title"
             >
-              The internet
+              The internet —
               <br />
-              optimized for
+              optimized for{" "}
+              <span className="italic font-normal text-zinc-400">virality</span>
               <br />
-              <span className="italic font-normal text-zinc-400">virality</span> is
-              broken.
+              — is broken.
             </h2>
           </div>
           <div className="lg:col-span-6 lg:col-start-7 flex items-end">
             <p className="text-zinc-400 text-base md:text-lg leading-relaxed border-l border-white/10 pl-6">
-              Every stakeholder loses in the current model. Creators chase the
-              algorithm. Viewers drown in noise. Advertisers buy reach without
-              real intent. F3 is built to invert this — a media stack designed
+              The current attention economy is a failing model. Creators chase
+              algorithms, viewers drown in noise, and advertisers buy reach
+              without intent. F3 inverts this dynamic — a media stack engineered
               for <span className="text-white">value</span>,{" "}
               <span className="text-white">signal</span>, and{" "}
               <span className="text-white">conviction</span>.

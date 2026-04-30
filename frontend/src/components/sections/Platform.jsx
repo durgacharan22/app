@@ -5,7 +5,7 @@ import { Compass, Radio, Coins, Layers } from "lucide-react";
 const LAYERS = [
   {
     id: "discover",
-    name: "F3 Discover",
+    name: "Discover",
     tag: "Layer 01 · Intelligence",
     icon: Compass,
     desc: "AI-powered content intelligence that organizes signal across the web — surfacing what matters, ranking by integrity, not virality.",
@@ -13,7 +13,7 @@ const LAYERS = [
   },
   {
     id: "engage",
-    name: "F3 Engage",
+    name: "Engage",
     tag: "Layer 02 · Experience",
     icon: Radio,
     desc: "A directed-intent engagement ecosystem. Viewers come with purpose; the platform rewards depth, recall, and informed action.",
@@ -21,7 +21,7 @@ const LAYERS = [
   },
   {
     id: "monetize",
-    name: "F3 Monetize",
+    name: "Monetize",
     tag: "Layer 03 · Value",
     icon: Coins,
     desc: "A creator and advertiser value engine. Premium adjacency, transparent attribution, durable revenue across the stack.",

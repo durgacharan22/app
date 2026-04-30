@@ -95,8 +95,9 @@ export default function Market() {
           </div>
           <div className="lg:col-span-5 flex items-end">
             <p className="text-zinc-400 text-base leading-relaxed">
-              The next decade of media isn't won on watch-time — it's won on
-              intent, integrity and informed action. F3 sits at the center.
+              The next decade of media will not be won on watch-time — it will
+              be won on intent, integrity, and informed action. F3 is the
+              infrastructure for that future.
             </p>
           </div>
         </div>
