@@ -28,7 +28,7 @@ export default function Solutions() {
             <h2 className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]">
               The compounding
               <br />
-              <span className="italic font-normal text-zinc-400">flywheel.</span>
+              <span className="text-zinc-400">flywheel</span>
             </h2>
           </div>
           <div className="lg:col-span-5 flex items-end">

@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight, ArrowDown } from "lucide-react";
+import { ArrowUpRight, ArrowDown, ChevronDown } from "lucide-react";
 import EcosystemFlywheel from "../EcosystemFlywheel";
 
 export default function Hero() {
@@ -8,7 +8,7 @@ export default function Hero() {
     <section
       id="home"
       data-testid="section-hero"
-      className="relative min-h-[100svh] pt-24 md:pt-32 pb-16 md:pb-24 overflow-hidden"
+      className="relative min-h-[100svh] pt-24 md:pt-28 pb-6 overflow-hidden flex flex-col"
     >
       {/* Layered background */}
       <div className="absolute inset-0 grid-bg grid-mask opacity-60 pointer-events-none" />
@@ -68,7 +68,7 @@ export default function Hero() {
               className="font-serif-display text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-[1.0]"
             >
               A premium, AI-powered destination for news, knowledge and current
-              affairs.
+              affairs
             </motion.h2>
 
             <motion.p
@@ -127,6 +127,21 @@ export default function Hero() {
           </motion.div>
         </div>
       </div>
+
+      {/* Know More scroll cue pinned to bottom of hero viewport */}
+      <motion.a
+        href="#why-f3"
+        data-testid="hero-know-more"
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 1.1, duration: 0.8 }}
+        className="group mt-auto mx-auto flex flex-col items-center gap-2 pb-6 text-zinc-400 hover:text-white transition-colors"
+      >
+        <span className="text-[11px] font-mono uppercase tracking-[0.3em]">
+          Know more
+        </span>
+        <ChevronDown className="w-5 h-5 animate-bounce" strokeWidth={1.5} />
+      </motion.a>
     </section>
   );
 }

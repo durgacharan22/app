@@ -90,7 +90,7 @@ export default function Market() {
               From the attention economy
               <br />
               to the{" "}
-              <span className="italic font-normal text-zinc-400">intent economy.</span>
+              <span className="text-zinc-400">intent economy</span>
             </h2>
           </div>
           <div className="lg:col-span-5 flex items-end">

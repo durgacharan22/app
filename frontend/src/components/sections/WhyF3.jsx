@@ -70,9 +70,9 @@ export default function WhyF3() {
               The internet —
               <br />
               optimized for{" "}
-              <span className="italic font-normal text-zinc-400">virality</span>
+              <span className="text-zinc-400">virality</span>
               <br />
-              — is broken.
+              — is broken
             </h2>
           </div>
           <div className="lg:col-span-6 lg:col-start-7 flex items-end">

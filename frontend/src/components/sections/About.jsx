@@ -54,7 +54,7 @@ export default function About() {
               Building infrastructure
               <br />
               for the{" "}
-              <span className="italic font-normal text-zinc-400">future of media.</span>
+              <span className="text-zinc-400">future of media</span>
             </h2>
 
             <div className="space-y-5 text-zinc-300 text-base md:text-[17px] leading-relaxed max-w-2xl">
