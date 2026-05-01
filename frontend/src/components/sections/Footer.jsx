@@ -45,8 +45,8 @@ export default function Footer() {
           </div>
           <div className="font-serif-display text-3xl md:text-5xl lg:text-6xl tracking-tight text-white leading-[1.1]">
             F3 Media —{" "}
-            <span className="italic font-normal text-zinc-400">
-              Signal over noise.
+            <span className="font-normal text-zinc-400">
+              Signal over noise
             </span>
           </div>
         </div>
@@ -58,9 +58,15 @@ export default function Footer() {
               The premium AI-powered media ecosystem for news, knowledge and
               current affairs. Headquartered in the USA. Remote-first.
             </p>
-            <div className="mt-6 flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.25em] text-zinc-500">
-              <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
-              Building · MMXXV
+            <div className="mt-6 flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.25em] text-zinc-400">
+              <span className="text-zinc-600">Email ·</span>
+              <a
+                href="mailto:info@f3mediainc.com"
+                data-testid="footer-bio-email"
+                className="hover:text-white transition-colors normal-case tracking-normal"
+              >
+                info@f3mediainc.com
+              </a>
             </div>
           </div>
 
@@ -85,18 +91,7 @@ export default function Footer() {
             </div>
           ))}
 
-          <div className="col-span-2 md:col-span-1">
-            <div className="text-[10px] font-mono uppercase tracking-[0.3em] text-zinc-500 mb-4">
-              Email
-            </div>
-            <a
-              href="mailto:info@f3mediainc.com"
-              data-testid="footer-email"
-              className="text-sm text-zinc-300 hover:text-white transition-colors break-all"
-            >
-              info@f3mediainc.com
-            </a>
-          </div>
+          <div className="col-span-2 md:col-span-1" />
         </div>
 
         <div className="hr-line mb-6" />
