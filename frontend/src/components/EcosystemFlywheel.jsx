@@ -137,25 +137,6 @@ export default function EcosystemFlywheel() {
           );
         })}
       </svg>
-
-      {/* Floating data labels */}
-      <motion.div
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.6 }}
-        className="absolute -top-2 left-2 hidden md:flex items-center gap-2 text-[10px] font-mono uppercase tracking-widest text-zinc-500"
-      >
-        <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
-        Live ecosystem
-      </motion.div>
-      <motion.div
-        initial={{ opacity: 0, y: 6 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.8 }}
-        className="absolute -bottom-2 right-2 hidden md:block text-[10px] font-mono uppercase tracking-widest text-zinc-500"
-      >
-        04 · Connected nodes
-      </motion.div>
     </div>
   );
 }
